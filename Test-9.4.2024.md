@@ -4,7 +4,7 @@
 ##  Arrays 
 ### Arrays kann man sich als listen vorstellen und agieren auch als eine Liste
 
-    import java.io.File; //importen alle libaries
+    //importen alle libaries
     import java.util.Scanner;
 
     public class ArrayWriter {
